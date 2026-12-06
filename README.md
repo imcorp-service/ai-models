@@ -50,7 +50,7 @@ AI 모델 목록 공용 저장소입니다. 서비스 관리 화면이 이 목�
 | `no_sampling_params` | `temperature` · `top_p` · `top_k`를 기본값 외로 보내면 오류(400). Anthropic API 버전 `2026-10-21` 이상은 값과 무관하게 오류이므로, 그 버전을 쓰는 코드는 이 파라미터를 아예 보내지 않을 때만 지원으로 선언 |
 | `no_thinking_budget` | `thinking.budget_tokens`를 보내면 오류 |
 | `no_forced_tool_choice` | `tool_choice`의 `any` · `tool` 강제 지정 불가 |
-| `thinking_always_on` | `thinking: {type: "disabled"}`를 보내면 오류 |
+| `thinking_always_on` | `thinking: {type: "disabled"}`를 보내면 오류. 이 플래그가 없는 모델도 기본으로 생각할 수 있습니다 — 출력 한도는 [적용 가이드 §3.1](docs/INTEGRATION.md#31-출력-한도--생각-토큰도-한도에-듭니다) |
 | `max_completion_tokens` | `max_tokens` 대신 `max_completion_tokens`를 써야 함 |
 | `tools_via_responses_api` | 도구(함수) 호출은 Responses API로만 가능(Chat Completions에 `tools`를 보내면 안 됨) |
 
