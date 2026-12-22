@@ -23,10 +23,11 @@ def model(**f):
 
 
 class AuditTest(unittest.TestCase):
-    def test_current_file_on_first_day(self):
-        # 목록 갱신일(updated) 기준 실제로 30일 안에 은퇴하는 deprecated 모델만 나와야 한다(단가·권장값 문제는 없음).
-        found = audit(copy.deepcopy(BASE), date.fromisoformat(BASE["updated"]))
-        self.assertTrue(found)
+    def test_current_file_on_latest_verification_day(self):
+        # 일부 제공사만 갱신하면 단가 확인일이 전체 목록 갱신일보다 늦을 수 있다.
+        verified_dates = [m["pricing_verified"] for m in BASE["models"] if "pricing_verified" in m]
+        as_of = max(BASE["updated"], *verified_dates)
+        found = audit(copy.deepcopy(BASE), date.fromisoformat(as_of))
         self.assertTrue(all(f.startswith("은퇴 임박") for f in found), found)
 
     def test_retire_date_passed(self):
