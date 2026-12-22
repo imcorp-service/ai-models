@@ -17,7 +17,7 @@
 
 | 제공사 | 모델 목록 | 단가 | 지원 종료 | 모델별 기능·요청 형식 |
 |---|---|---|---|---|
-| Anthropic | [Models overview](https://platform.claude.com/docs/en/about-claude/models/overview) | [Pricing](https://platform.claude.com/docs/en/about-claude/pricing) | [Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations) (아래 "API parameter deprecations" 표 포함) | [Migration guide](https://platform.claude.com/docs/en/about-claude/models/migration-guide) |
+| Anthropic | [Models overview](https://platform.claude.com/docs/en/models/overview) | [Pricing](https://platform.claude.com/docs/en/about-claude/pricing) | [Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations) (아래 "API parameter deprecations" 표 포함) | [Migration guide](https://platform.claude.com/docs/en/about-claude/models/migration-guide) |
 | OpenAI | [Models](https://developers.openai.com/api/docs/models) | [Pricing](https://developers.openai.com/api/docs/pricing) | [Deprecations](https://developers.openai.com/api/docs/deprecations) | `https://developers.openai.com/api/docs/models/<모델 ID>`, [Latest model guide](https://developers.openai.com/api/docs/guides/latest-model) |
 | Gemini | [Models](https://aistudio.google.com/docs/models) | [Pricing](https://aistudio.google.com/docs/pricing) | [Deprecations](https://aistudio.google.com/docs/deprecations) | `https://aistudio.google.com/docs/models/<모델 ID>`, [Thinking](https://aistudio.google.com/docs/thinking) |
 
